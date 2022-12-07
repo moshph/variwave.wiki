@@ -1,6 +1,6 @@
 # Refarence
 
-* function
+* [function](/Functions)
 * const
 * global_Variable
 
