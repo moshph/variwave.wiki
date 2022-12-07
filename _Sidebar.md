@@ -1,6 +1,6 @@
 # Refarence
 
-* [function](/Functions)
+* [function](https://github.com/moshph/variwave/wiki)
 * const
 * global_Variable
 
